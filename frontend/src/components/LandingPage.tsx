@@ -1603,21 +1603,6 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           </div>
         </footer>
 
-        {/* Floating Quick Dock for Instant Stitch App Access */}
-        <div className="fixed bottom-6 right-6 z-50">
-          <button
-            type="button"
-            onClick={() => onNavigate('field_select')}
-            className="flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-[#141313]/90 hover:bg-[#1f1e1e] border border-white/[0.15] text-white text-xs font-semibold shadow-[0_8px_32px_rgba(0,0,0,0.6)] backdrop-blur-xl transition-all hover:scale-105 cursor-pointer group"
-            title="Launch Google Stitch Workspace"
-          >
-            <span className="w-2 h-2 rounded-full bg-[#22d3ee] shadow-[0_0_8px_#22d3ee] animate-pulse" />
-            <span>Enter Stitch Workspace</span>
-            <span className="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform text-[#c084fc]">
-              arrow_forward
-            </span>
-          </button>
-        </div>
       </div>
     </div>
   );
